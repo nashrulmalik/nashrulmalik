@@ -28,7 +28,3 @@ I spent the last seven years designing complex enterprise software, including an
 - Portfolio: [nashrulmalik.com](https://nashrulmalik.com)
 - LinkedIn: [linkedin.com/in/nashrulmalik](https://www.linkedin.com/in/nashrulmalik/)
 - Email: [nashrulmalik@gmail.com](mailto:nashrulmalik@gmail.com)
-
----
-
-<sub>This repository also holds the source of my portfolio site, built with [Astro](https://astro.build) and Tailwind CSS. Run `pnpm install`, then `pnpm dev` to start it locally.</sub>
