@@ -12,6 +12,10 @@ I spent the last seven years designing complex enterprise software, including an
 - **Multilingual and Southeast Asian NLP:** making models work as well in Indonesian (and Arabic) as in English
 - **Human–AI interaction:** designing AI systems people can understand and trust
 
+## 🧪 Featured project
+
+**[Agent Transparency Kit](https://github.com/nashrulmalik/agent-transparency-kit)** (work in progress): open-source React components that help people understand, check and correct what an AI agent is doing, in English, Indonesian and Arabic (RTL). [Explore the components](https://nashrulmalik.github.io/agent-transparency-kit/)
+
 ## 📚 Currently learning
 
 - Stanford **CME 295: Transformers & Large Language Models** (self-study through public course materials)
