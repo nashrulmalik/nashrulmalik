@@ -14,7 +14,7 @@ I spent the last seven years designing complex enterprise software, including an
 
 ## 🧪 Featured project
 
-**[Agent Transparency Kit](https://github.com/nashrulmalik/agent-transparency-kit)** (work in progress): open-source React components that help people understand, check and correct what an AI agent is doing, in English, Indonesian and Arabic (RTL). [Explore the components](https://nashrulmalik.github.io/agent-transparency-kit/)
+**[Agent Transparency Kit](https://github.com/nashrulmalik/agent-transparency-kit)** (work in progress): open-source React components that help people understand, check and correct what an AI agent is doing, in English, Indonesian and Arabic (RTL). [Try the demo](https://nashrulmalik.github.io/agent-transparency-kit/?path=/story/demo-bill-payment--default) or [explore the components](https://nashrulmalik.github.io/agent-transparency-kit/).
 
 ## 📚 Currently learning
 
