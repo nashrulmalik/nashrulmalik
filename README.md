@@ -12,9 +12,11 @@ I spent the last seven years designing complex enterprise software, including an
 - **Multilingual and Southeast Asian NLP:** making models work as well in Indonesian (and Arabic) as in English
 - **Human–AI interaction:** designing AI systems people can understand and trust
 
-## 🧪 Featured project
+## 🧪 Featured projects
 
 **[Agent Transparency Kit](https://github.com/nashrulmalik/agent-transparency-kit)** (work in progress): open-source React components that help people understand, check and correct what an AI agent is doing, in English, Indonesian and Arabic (RTL). [Try the demo](https://nashrulmalik.github.io/agent-transparency-kit/?path=/story/demo-bill-payment--default) or [explore the components](https://nashrulmalik.github.io/agent-transparency-kit/).
+
+**[Awqat](https://github.com/nashrulmalik/awqat)** (preparing for closed testing on Google Play): a prayer times app for Android with no ads, accounts or servers. It charts how prayer times shift through the year, and includes a qibla compass, a countdown widget and auto silent, in 21 languages including RTL. Built with Kotlin and Jetpack Compose.
 
 ## 📚 Currently learning
 
