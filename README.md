@@ -18,6 +18,8 @@ I spent the last seven years designing complex enterprise software, including an
 
 **[Awqat](https://github.com/nashrulmalik/awqat)** (preparing for closed testing on Google Play): a prayer times app for Android with no ads, accounts or servers. It charts how prayer times shift through the year, and includes a qibla compass, a countdown widget and auto silent, in 21 languages including RTL. Built with Kotlin and Jetpack Compose.
 
+**[Multimodal Moderation](https://github.com/nashrulmalik/omni)** (Udacity course project): a moderation service that checks text, images, audio and video before they reach an AI agent, with LLM-as-judge evals and tracing. Built with Pydantic AI, Gemini and FastAPI.
+
 ## 📚 Currently learning
 
 - Stanford **CME 295: Transformers & Large Language Models** (self-study through public course materials)
